@@ -46,6 +46,7 @@ public class SoundManager : MonoBehaviour
         bgmSource.volume = 0.8f;
         PlayBGM(EBGMType.Normal);
     }
+    //테스트용주석
 
     #region BGM
     public void PlayBGM(AudioClip clip)
